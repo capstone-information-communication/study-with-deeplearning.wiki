@@ -10,4 +10,5 @@
 <h1>📸 회의 내용 </h1>
 <ul>
     <li><a href="https://github.com/capstone-information-communication/study-with-deeplearning/wiki/%5B%ED%9A%8C%EC%9D%98%5D-22.03.29-%ED%9A%8C%EC%9D%98-%EB%82%B4%EC%9A%A9">22.03.29 회의 내용</a></li>
+    <li><a href="https://github.com/capstone-information-communication/study-with-deeplearning/wiki/%5B%ED%9A%8C%EC%9D%98%5D-22.04.04-%ED%9A%8C%EC%9D%98-%EB%82%B4%EC%9A%A9">22.04.04 회의 내용</a></li>
 </ul>
